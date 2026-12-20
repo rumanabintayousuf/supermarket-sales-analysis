@@ -1,12 +1,12 @@
 # Supermarket Sales Data Analysis
 
-<p align="center">
-  <strong>Exploratory Data Analysis · Retail Analytics · Business Insights</strong>
-</p>
 
-<p align="center">
+  <strong>Exploratory Data Analysis · Retail Analytics · Business Insights</strong>
+
+
+
   A Python-based analysis of 1,000 supermarket transactions to understand revenue patterns, product performance, customer behaviour, and operational trends.
-</p>
+
 
 ---
 
